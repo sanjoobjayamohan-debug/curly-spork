@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janamithram Digital Service Center - Central Portal</title>
+  <meta name="description" content="Official digital service directory and customer billing utility for Janamithram Digital Service Center. Submit applications for state and central government services.">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="app-container" id="appContainer">
+    <!-- Header Navigation -->
+    <header id="mainHeader">
+      <div class="header-content">
+        <!-- Logo and brand -->
+        <a href="#" class="brand" id="brandLink">
+          <div class="brand-logo" id="brandLogo">J</div>
+          <div class="brand-info" id="brandInfo">
+            <h1>JANAMITHRAM</h1>
+            <p>Digital Service Center</p>
+          </div>
+        </a>
+
+        <!-- Controls (Center Tabs & Wallet & Switcher) -->
+        <div class="nav-controls" id="navControls">
+          <!-- Dynamic navigation buttons based on Role -->
+          <nav class="nav-tabs" id="navTabsWrapper">
+            <!-- Populated via Javascript -->
+          </nav>
+
+          <!-- Wallet Quick Balance -->
+          <div class="header-wallet" id="headerWalletBadge" title="Click to open wallet portal">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" style="margin-right: 4px;"><rect x="2" y="4" width="20" height="16" rx="2" ry="2"></rect><line x1="12" y1="20" x2="12" y2="4"></line><line x1="4" y1="12" x2="20" y2="12"></line></svg>
+            <span id="headerWalletVal">₹0.00</span>
+          </div>
+
+          <!-- Sandbox Role switcher -->
+          <div class="user-switch" id="userSwitchWrapper">
+            <button class="switch-btn active" data-role="user" id="roleBtnUser">Operator/User</button>
+            <button class="switch-btn" data-role="admin" id="roleBtnAdmin">Administrator</button>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Announcements Slider -->
+    <div class="announcement-slider-wrap" id="announcementSlider">
+      <div class="slider-title">📢 Government Announcements</div>
+      <div class="slider-body">
+        <button class="slider-nav-btn prev-btn" id="sliderPrevBtn" aria-label="Previous announcement">&larr;</button>
+        <div class="slider-content-container" id="sliderContent">
+          <!-- Populated via Javascript -->
+        </div>
+        <button class="slider-nav-btn next-btn" id="sliderNextBtn" aria-label="Next announcement">&rarr;</button>
+      </div>
+      <div class="slider-dots" id="sliderDots">
+        <!-- Populated via Javascript -->
+      </div>
+    </div>
+
+    <!-- Main View Section -->
+    <main id="appMain">
+      <!-- Renders current view dynamically -->
+      <div class="empty-state">
+        <h3 class="empty-title">Loading digital center console...</h3>
+        <p>Please wait a moment while the dashboard elements are compiled.</p>
+      </div>
+    </main>
+
+    <!-- Global Footer -->
+    <footer id="appFooter">
+      <div class="footer-content">
+        <span class="footer-logo">© 2026 Janamithram Digital Service Center</span>
+        <span style="font-size: 12px; color: var(--text-light);">Secure Counter Gateway Session</span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Notification Banner Container -->
+  <div class="notification-banner-container" id="notificationContainer">
+    <!-- Populated via Javascript alerts -->
+  </div>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modalOverlay" style="display: none;">
+    <div class="modal-content" id="modalContent">
+      <!-- Populated dynamically via modal functions -->
+    </div>
+  </div>
+
+  <!-- Application Execution Script -->
+  <script type="module" src="./src/app.js"></script>
+</body>
+</html>
